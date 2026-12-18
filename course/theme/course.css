@@ -699,3 +699,29 @@ body {
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; }
 }
+
+
+/* Eight-week roadmap cards */
+.roadmap-plan {
+  cursor: pointer;
+  border-color: rgba(142,169,255,.20);
+  background:
+    radial-gradient(circle at 92% 5%, rgba(142,169,255,.055), transparent 12rem),
+    linear-gradient(145deg, rgba(18,32,51,.96), rgba(12,22,38,.96));
+}
+.roadmap-plan .roadmap-state {
+  color: #9eb4ff;
+}
+.roadmap-plan:hover {
+  border-color: rgba(113,232,206,.4);
+}
+.roadmap-note {
+  margin: 1rem 0 0 !important;
+  padding: .8rem 1rem;
+  border: 1px solid rgba(142,169,255,.19);
+  border-radius: 10px;
+  background: rgba(142,169,255,.055);
+  color: #9fb1cb !important;
+  font-size: .82rem;
+  line-height: 1.9 !important;
+}

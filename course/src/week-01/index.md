@@ -1,5 +1,9 @@
 # هفتهٔ اول — Python از پایه تا تحلیل داده
 
+**خروجی هفته:** یک برنامهٔ خط فرمان برای تحلیل مقدماتی کیفیت CSV، همراه تست و README.
+
+[مشاهدهٔ برنامهٔ روزبه‌روز هفتهٔ اول](../roadmap/week-01.md) · [مشاهدهٔ نقشهٔ کامل ۸ هفته‌ای](../roadmap/index.md)
+
 ## هدف آموزشی
 
 در پایان این هفته باید بتوانی یک برنامهٔ خط فرمان کوچک و قابل‌اعتماد بنویسی، دادهٔ CSV را بخوانی، دادهٔ نامعتبر را تشخیص بدهی، توابع قابل‌آزمایش طراحی کنی و برای هر تصمیم کدنویسی دلیل فنی ارائه بدهی.
@@ -20,28 +24,28 @@
 
 در PowerShell ویندوز:
 
-```powershell
+~~~powershell
 py --version
 py -m pip --version
 mkdir E:\Python-Lab
 cd E:\Python-Lab
-```
+~~~
 
-اگر دستور `py` شناخته نشد، نصب Python یا PATH را بررسی کن. نصب‌کنندهٔ رسمی: https://www.python.org/downloads/
+اگر دستور py شناخته نشد، نصب Python یا PATH را بررسی کن. نصب‌کنندهٔ رسمی: https://www.python.org/downloads/
 
 ساخت محیط مجازی:
 
-```powershell
+~~~powershell
 py -m venv .venv
 .\.venv\Scripts\Activate.ps1
 python --version
-```
+~~~
 
 در PowerShell اگر اجرای اسکریپت فعال‌سازی مسدود بود، می‌توانی بدون فعال‌سازی هم از مفسر محیط مجازی استفاده کنی:
 
-```powershell
+~~~powershell
 .\.venv\Scripts\python.exe --version
-```
+~~~
 
 **قاعده:** برای این هفته نصب کتابخانهٔ خارجی لازم نیست. کتابخانهٔ استاندارد Python کافی است.
 

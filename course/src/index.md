@@ -8,7 +8,7 @@
     <p class="hero-lead">مسیر یادگیری مهندسی هوش مصنوعی، برنامه‌نویسی و امنیت؛ از مفاهیم بنیادی تا پروژه‌های واقعی، با درس‌های مرحله‌ای، تمرین عملی و آزمون سنجش مهارت.</p>
     <div class="hero-actions">
       <a class="action-primary" href="week-01/index.html">شروع یادگیری <span>←</span></a>
-      <a class="action-secondary" href="about.html">دربارهٔ آکادمی</a>
+      <a class="action-secondary" href="roadmap/index.html">برنامهٔ کامل ۸ هفته‌ای</a><a class="action-secondary" href="about.html">دربارهٔ آکادمی</a>
     </div>
     <div class="hero-trust">
       <span>رایگان و در دسترس همه</span>
@@ -45,9 +45,9 @@
 
 <section class="metric-strip" aria-label="ویژگی‌های دوره">
   <div class="metric-item"><strong>۱۰۰٪</strong><span>رایگان</span></div>
-  <div class="metric-item"><strong>۶</strong><span>درس در هفتهٔ اول</span></div>
-  <div class="metric-item"><strong>۵۱</strong><span>پرسش آزمون</span></div>
-  <div class="metric-item"><strong>۱</strong><span>پروژهٔ عملی آغازین</span></div>
+  <div class="metric-item"><strong>۸</strong><span>هفتهٔ آموزشی</span></div>
+  <div class="metric-item"><strong>۵۶</strong><span>روز برنامه‌ریزی‌شده</span></div>
+  <div class="metric-item"><strong>۱۱۲–۱۶۸</strong><span>ساعت یادگیری</span></div>
 </section>
 
 <section class="section-block progress-section">
@@ -60,60 +60,68 @@
 
 <section class="section-block">
   <div class="section-heading">
-    <div><span class="section-eyebrow">LEARNING ROADMAP</span><h2>نقشهٔ راه یادگیری</h2><p>هر مرحله بر پایهٔ مهارت‌های مرحلهٔ قبل ساخته می‌شود. فعلاً هفتهٔ اول فعال است.</p></div>
+    <div><span class="section-eyebrow">LEARNING ROADMAP</span><h2>نقشهٔ راه یادگیری</h2><p>برنامهٔ روزانهٔ ۵۶ روز، از Python پایه تا ریاضیات مدل‌های هوش مصنوعی؛ جزئیات و خروجی هر هفته را ببین.</p></div>
     <span class="section-index">۰۲ / مسیر دوره</span>
   </div>
   <div class="roadmap-grid">
-    <a class="roadmap-card roadmap-active" href="week-01/index.html">
-      <div class="roadmap-top"><span class="roadmap-number">WEEK 01</span><span class="roadmap-state state-active">اکنون فعال</span></div>
+    <a class="roadmap-card roadmap-active" href="roadmap/week-01.html">
+      <div class="roadmap-top"><span class="roadmap-number">WEEK 01</span><span class="roadmap-state state-active">درس‌ها فعال</span></div>
       <div class="roadmap-icon icon-python">Py</div>
-      <h3>Python و تفکر برنامه‌نویسی</h3>
-      <p>از متغیرها و منطق تا توابع، فایل‌ها، تست‌نویسی و تحلیل کیفیت داده.</p>
-      <div class="roadmap-bottom"><span>۶ درس + پروژه + آزمون</span><b>شروع هفته <i>←</i></b></div>
+      <h3>Python پایه</h3>
+      <p>متغیرها، منطق، حلقه‌ها، ساختمان داده، توابع، فایل‌ها و تست.</p>
+      <div class="roadmap-bottom"><span>پروژهٔ Dataset Inspector</span><b>برنامهٔ هفته <i>←</i></b></div>
     </a>
-    <div class="roadmap-card roadmap-soon">
-      <div class="roadmap-top"><span class="roadmap-number">WEEK 02</span><span class="roadmap-state">در مسیر انتشار</span></div>
+    <a class="roadmap-card roadmap-plan" href="roadmap/week-02.html">
+      <div class="roadmap-top"><span class="roadmap-number">WEEK 02</span><span class="roadmap-state">برنامه منتشر شد</span></div>
+      <div class="roadmap-icon icon-python">Py+</div>
+      <h3>Python مهندسی</h3>
+      <p>OOP، package، فایل، SQLite، API، تست، logging و مهندسی پروژه.</p>
+      <div class="roadmap-bottom"><span>پروژهٔ API Data Client</span><b>برنامهٔ هفته <i>←</i></b></div>
+    </a>
+    <a class="roadmap-card roadmap-plan" href="roadmap/week-03.html">
+      <div class="roadmap-top"><span class="roadmap-number">WEEK 03</span><span class="roadmap-state">برنامه منتشر شد</span></div>
       <div class="roadmap-icon icon-network">↗</div>
-      <h3>شبکه و اینترنت</h3>
-      <p>مدل OSI و TCP/IP، آدرس‌دهی IP، پورت‌ها، DNS، TCP و UDP.</p>
-      <div class="roadmap-bottom"><span>مبانی شبکه</span><span>به‌زودی</span></div>
-    </div>
-    <div class="roadmap-card roadmap-soon">
-      <div class="roadmap-top"><span class="roadmap-number">WEEK 03</span><span class="roadmap-state">در مسیر انتشار</span></div>
+      <h3>مبانی شبکه</h3>
+      <p>OSI، TCP/IP، IPv4، subnet، DNS، port، TCP/UDP و routing.</p>
+      <div class="roadmap-bottom"><span>پروژهٔ Network Notebook</span><b>برنامهٔ هفته <i>←</i></b></div>
+    </a>
+    <a class="roadmap-card roadmap-plan" href="roadmap/week-04.html">
+      <div class="roadmap-top"><span class="roadmap-number">WEEK 04</span><span class="roadmap-state">برنامه منتشر شد</span></div>
       <div class="roadmap-icon icon-linux">⌘</div>
-      <h3>Linux و اصول امنیت</h3>
-      <p>خط فرمان، فایل‌سیستم، کاربران، مجوزها، پردازه‌ها و مفاهیم امنیتی.</p>
-      <div class="roadmap-bottom"><span>محیط آزمایشگاهی</span><span>به‌زودی</span></div>
-    </div>
-    <div class="roadmap-card roadmap-soon">
-      <div class="roadmap-top"><span class="roadmap-number">WEEK 04</span><span class="roadmap-state">در مسیر انتشار</span></div>
+      <h3>سیستم‌عامل و امنیت</h3>
+      <p>Linux، permission، process، hardening، CIA و رمزنگاری.</p>
+      <div class="roadmap-bottom"><span>پروژهٔ Linux Baseline</span><b>برنامهٔ هفته <i>←</i></b></div>
+    </a>
+    <a class="roadmap-card roadmap-plan" href="roadmap/week-05.html">
+      <div class="roadmap-top"><span class="roadmap-number">WEEK 05</span><span class="roadmap-state">برنامه منتشر شد</span></div>
       <div class="roadmap-icon icon-web">{ }</div>
-      <h3>امنیت برنامه‌های وب</h3>
-      <p>HTTP، API، نشست‌ها، احراز هویت و تحلیل آسیب‌پذیری‌های وب.</p>
-      <div class="roadmap-bottom"><span>امنیت کاربردی</span><span>به‌زودی</span></div>
-    </div>
-    <div class="roadmap-card roadmap-soon">
-      <div class="roadmap-top"><span class="roadmap-number">WEEK 05</span><span class="roadmap-state">در مسیر انتشار</span></div>
+      <h3>امنیت وب</h3>
+      <p>HTTP، cookie، session، API، کنترل دسترسی و OWASP Top 10:2025.</p>
+      <div class="roadmap-bottom"><span>پروژهٔ Secure Local Web App</span><b>برنامهٔ هفته <i>←</i></b></div>
+    </a>
+    <a class="roadmap-card roadmap-plan" href="roadmap/week-06.html">
+      <div class="roadmap-top"><span class="roadmap-number">WEEK 06</span><span class="roadmap-state">برنامه منتشر شد</span></div>
       <div class="roadmap-icon icon-shield">◇</div>
-      <h3>تست نفوذ مجاز</h3>
-      <p>شناسایی، ارزیابی، اعتبارسنجی در آزمایشگاه و گزارش فنی.</p>
-      <div class="roadmap-bottom"><span>تمرین کنترل‌شده</span><span>به‌زودی</span></div>
-    </div>
-    <div class="roadmap-card roadmap-soon">
-      <div class="roadmap-top"><span class="roadmap-number">WEEK 06</span><span class="roadmap-state">در مسیر انتشار</span></div>
+      <h3>تست نفوذ قانونی</h3>
+      <p>Scope، مجوز، ارزیابی آزمایشگاهی، شواهد، گزارش و بازآزمایی.</p>
+      <div class="roadmap-bottom"><span>پروژهٔ Authorized Lab Assessment</span><b>برنامهٔ هفته <i>←</i></b></div>
+    </a>
+    <a class="roadmap-card roadmap-plan" href="roadmap/week-07.html">
+      <div class="roadmap-top"><span class="roadmap-number">WEEK 07</span><span class="roadmap-state">برنامه منتشر شد</span></div>
       <div class="roadmap-icon icon-math">∑</div>
-      <h3>ریاضیات هوش مصنوعی</h3>
-      <p>جبر خطی، بردار و ماتریس، احتمال، آمار، مشتق و گرادیان.</p>
-      <div class="roadmap-bottom"><span>پایهٔ ریاضی مدل‌ها</span><span>به‌زودی</span></div>
-    </div>
-    <div class="roadmap-card roadmap-soon roadmap-wide">
-      <div class="roadmap-top"><span class="roadmap-number">WEEK 07+</span><span class="roadmap-state">در مسیر انتشار</span></div>
+      <h3>جبر خطی، احتمال و آمار</h3>
+      <p>بردار، ماتریس، dot product، دستگاه خطی، توزیع و آمار توصیفی.</p>
+      <div class="roadmap-bottom"><span>پروژهٔ Math for Data</span><b>برنامهٔ هفته <i>←</i></b></div>
+    </a>
+    <a class="roadmap-card roadmap-plan roadmap-wide" href="roadmap/week-08.html">
+      <div class="roadmap-top"><span class="roadmap-number">WEEK 08</span><span class="roadmap-state">برنامه منتشر شد</span></div>
       <div class="roadmap-icon icon-ai">AI</div>
-      <h3>یادگیری ماشین و شبکه‌های عصبی</h3>
-      <p>از داده و ویژگی تا تابع هزینه، بهینه‌سازی، آموزش مدل و مفاهیم یادگیری عمیق.</p>
-      <div class="roadmap-bottom"><span>ورود به مهندسی AI</span><span>به‌زودی</span></div>
-    </div>
+      <h3>مشتق، گرادیان و مدل‌های هوش مصنوعی</h3>
+      <p>مشتق، گرادیان، loss، بهینه‌سازی، regression، شبکهٔ عصبی و backpropagation.</p>
+      <div class="roadmap-bottom"><span>پروژهٔ Tiny AI Model</span><b>برنامهٔ هفته <i>←</i></b></div>
+    </a>
   </div>
+  <p class="roadmap-note">توجه: راهنمای برنامهٔ تمام هفته‌ها منتشر شده است؛ درس‌های تفصیلی و آزمون‌های تعاملی هفته‌های ۲ تا ۸ هنوز در حال تدوین‌اند.</p>
 </section>
 
 <section class="section-block method-section">
