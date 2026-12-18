@@ -42,11 +42,8 @@ jobs:
         with:
           mdbook-version: "latest"
 
-      - name: Enable and configure GitHub Pages
+      - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
-        with:
-          enablement: true
-          token: ${{ secrets.PAGES_ENABLEMENT_TOKEN }}
 
       - name: Build the static site
         run: mdbook build course --dest-dir course/book
