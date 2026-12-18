@@ -1,8 +1,9 @@
 [book]
-title = "Training | مسیر مهندسی Python، شبکه و هوش مصنوعی"
-authors = ["Training Academy"]
+title = "MobtakerAI Academy | آکادمی رایگان هوش مصنوعی"
+authors = ["MobtakerAI · مبتکران نیک‌افزار"]
 language = "fa"
 src = "src"
+description = "آموزش رایگان و پروژه‌محور برنامه‌نویسی، شبکه، امنیت و هوش مصنوعی از پایه"
 
 [build]
 build-dir = "book"
@@ -15,4 +16,4 @@ git-repository-url = "https://github.com/farzadgmma/Training-"
 edit-url-template = "https://github.com/farzadgmma/Training-/edit/main/course/{path}"
 site-url = "/Training-/"
 additional-css = ["theme/course.css"]
-additional-js = ["theme/quizzes.js", "theme/progress.js"]
+additional-js = ["theme/quizzes.js", "theme/progress.js", "theme/brand.js"]
