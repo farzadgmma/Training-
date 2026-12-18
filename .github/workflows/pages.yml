@@ -17,14 +17,12 @@ permissions:
   id-token: write
 
 concurrency:
-  group: "github-pages"
+  group: "training-pages"
   cancel-in-progress: true
 
 jobs:
-  build-and-deploy:
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+  build:
+    name: Test and build mdBook
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
@@ -55,6 +53,7 @@ jobs:
           path: course/book
 
       - name: Wait for GitHub's automatic Pages workflow
+        if: github.event_name == 'push'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -84,6 +83,14 @@ jobs:
           echo "Timed out while waiting for the automatic Pages workflow."
           exit 1
 
+  deploy:
+    name: Publish mdBook to GitHub Pages
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
       - name: Deploy the mdBook artifact last
         id: deployment
         uses: actions/deploy-pages@v4
