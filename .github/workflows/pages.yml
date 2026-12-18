@@ -37,11 +37,13 @@ jobs:
       - name: Run Python lab tests
         run: python -m unittest discover -s labs/week-01 -p "test_*.py" -v
 
-      - name: Install stable Rust toolchain
-        uses: dtolnay/rust-toolchain@stable
+      - name: Setup mdBook (Rust-based static site generator)
+        uses: peaceiris/actions-mdbook@v2
+        with:
+          mdbook-version: "latest"
 
-      - name: Install mdBook
-        run: cargo install mdbook --locked
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
 
       - name: Build the static site
         run: mdbook build course --dest-dir course/book
