@@ -1,0 +1,7 @@
+id,age,score,city
+1,17,18.5,Tehran
+2,18,,Shiraz
+3,16,16.0,Tehran
+4,19,20,Karaj
+5,,17.5,Tehran
+6,18,?,Shiraz
